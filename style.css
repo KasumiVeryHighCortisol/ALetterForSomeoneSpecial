@@ -47,16 +47,16 @@ body {
     padding: 20px 20px 0 20px;
     display: flex;
     flex-direction: column;
-    justify-content:center;
+    justify-content: flex-start;
     align-items: center;
     text-align: center;
-    background-image: url("window-bg,png");
+    background-image: url("Images/window.png.png");
     background-size: contain;
     background-repeat: no-repeat;
     background-position:center;
     border-radius: 12px;
     gap: 1px;
-    padding-top: 180px;
+    padding-top: 30px;
 
     transform: scale(1.2);
     opacity: 0;
@@ -70,7 +70,8 @@ body {
 
 h1 {
     font-size: 30px;
-    margin:0;
+    margin: 0 0 20px 0;
+    order: -2;
 }
 
 p {
@@ -81,8 +82,9 @@ p {
 
 .cat {
     width: 250px;
-    margin: 10px 0;
+    margin: 20px auto;
     transition: width 0.4s ease;
+    order: 0;
 }
 
 .letter-wind.final .cat {
@@ -95,6 +97,7 @@ p {
     justify-content: center;
     gap: 30px;
     position: relative;
+    order: 1;
 }
 
 .no-wrapper {
@@ -119,12 +122,16 @@ display: inline-block;
     z-index: 2;
     transform-origin: center;
     transition: transform 0.3s ease;
+    width: 150px;
+    margin-right: 150px;
 }
 
 .no-btn {
     z-index: 1;
     position: relative;
     transition: transform 0.15s ease;
+    width: 150px;
+    margin-left: 80px;
     cursor: default;
 }
 

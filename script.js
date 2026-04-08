@@ -20,6 +20,19 @@ envelope.addEventListener("click", () => {
     },50);
 })
 
+// Logic to move the NO btn
+
+noBtn.style.position = "fixed";
+
+noBtn.addEventListener("mouseover", () => {
+    const randomX = Math.random() * (window.innerWidth - 100);
+    const randomY = Math.random() * (window.innerHeight - 100);
+
+    noBtn.style.transition = "all 0.3s ease";
+    noBtn.style.left = randomX + "px";
+    noBtn.style.top = randomY + "px";
+});
+
 // Logic to make Yes btn to grow
 
 let yesScale = 1;
@@ -54,5 +67,5 @@ yesBtn.addEventListener("click", () => {
 
     finalText.style.display = "block";
     finalText.innerHTML = 
-        ` <a href="https://example.com" target="_blank" rel="noopener" class="final-link">Since you really want to read it, click here to open the letter.</a>`;
+        ` <a href="https://heyzine.com/flip-book/1b44cc605e.html" target="_blank" rel="noopener" class="final-link">Since you really want to read it, click here to open the letter.</a>`;
 });
